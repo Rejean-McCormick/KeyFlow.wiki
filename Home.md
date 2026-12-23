@@ -1,5 +1,11 @@
 # KeyFlow
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The 21 December form-workshop HTML adds an accessible local Wormhole navigation entry while remaining a local draft.
+>
+> **Version/scope: ** 0.1.0 (local declarative form/workflow workshop). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 **Forms that lead somewhere.**
 
 KeyFlow is a multilingual, declarative form and workflow engine designed to provide shared form infrastructure across the kOA Digital Ecosystem.

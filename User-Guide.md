@@ -1,5 +1,9 @@
 # User Guide
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The owner’s package identifies version 0.1.0 and the web header explicitly labels the workshop as Brouillon local. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 [Home](Home) · [Quick Start](Quick-Start) · [Form Blueprints](Form-Blueprints)
 
 ## The primary workspace

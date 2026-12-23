@@ -1,5 +1,9 @@
 # Implementation Status
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** KeyFlow continues to own shared declarative form infrastructure and its validation workflow, not the consumer’s business approval or identity authority. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 [Home](Home) · [Roadmap](Roadmap) · [Testing and Diagnostics](Testing-and-Diagnostics)
 
 ## Version 0.1.0 — local candidate

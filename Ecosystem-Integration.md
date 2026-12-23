@@ -1,5 +1,9 @@
 # Ecosystem Integration
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The header link opens the local Wormhole launcher separately with noopener/noreferrer. It does not execute a workflow, select an account or publish form data. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 [Home](Home) · [Engine API](Engine-API) · [Multilingual Architecture](Multilingual-Architecture)
 
 KeyFlow is intended to provide reusable form infrastructure across the kOA Digital Ecosystem. Integration must preserve explicit ownership and avoid replacing application-specific contracts with a general form renderer.
